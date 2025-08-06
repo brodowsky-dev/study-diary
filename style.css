@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #333;
+  padding: 20px;
+}
+
+body.escuro {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2em;
+  color: #5b2c6f;
+}
+
+#toggle-tema {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  padding: 8px 12px;
+  font-size: 1.2em;
+  background-color: #eee;
+  color: #333;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s;
+  z-index: 1000;
+}
+
+#toggle-tema:hover {
+  background-color: #ddd;
+}
+
+body.escuro #toggle-tema {
+  background-color: #444;
+  color: white;
+}
+
+form {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #5b2c6f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+form button:hover {
+  background-color: #7e3a9b;
+}
+
+body.escuro form,
+body.escuro .entrada,
+body.escuro header {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+  border-color: #333;
+}
+
+body.escuro input,
+body.escuro textarea {
+  background-color: #2a2a2a;
+  color: white;
+  border: 1px solid #444;
+}
+
+#entradas {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.entrada {
+  background-color: #fff;
+  border-left: 5px solid #7e3a9b;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.entrada strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.entrada button {
+  border: none;
+  background: transparent;
+  font-size: 1em;
+  cursor: pointer;
+  margin-left: 5px;
+  color: #888;
+}
+
+.entrada button:hover {
+  color: #000;
+}
+
+#limpar-tudo {
+  margin: 20px auto;
+  display: block;
+  padding: 10px 20px;
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#limpar-tudo:hover {
+  background-color: #e74c3c;
+}

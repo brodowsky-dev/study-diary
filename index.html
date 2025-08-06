@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/icons8-leitura-32 (1).ico" type="image/x-icon">
+    <title>📖 Study Diary</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <header>
+        <h1>📖 Study Diary</h1>
+        <p>Registre seus estudos para ter maior organização!</p>
+    </header>
+
+    <button id="toggle-tema" title="Alternar tema">🌙</button>
+
+    <main>
+    <form id="form-diario">
+      <label for="materia">📘Matéria:</label>
+      <input type="text" id="materia" required>
+
+      <label for="horas">⏱️Horas estudadas:</label>
+      <input type="number" id="horas" required>
+
+      <label for="comentario">📝Anotação:</label>
+      <textarea id="comentario" rows="3" required></textarea>
+
+      <button type="submit">Salvar</button>
+    </form>
+
+    <section id="entradas">
+    <h2>📖 Histórico de Estudos</h2>
+    <div id="lista-entradas"></div>
+    <button id="limpar-tudo">🗑️ Limpar todas as entradas</button>
+    </section>
+  </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
